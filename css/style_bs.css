@@ -1,0 +1,576 @@
+
+/*for all*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Baltica';
+    src: url('font/Baltica.ttf') format('truetype'); 
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Caslon_Becker';
+    src: url('font/Caslon_Becker.ttf') format('truetype'); 
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+.text_box{
+    height: 72px;       
+    line-height: 24px;     
+    overflow: hidden;     
+}
+
+p{
+    font-size: 20px;
+    font-family: 'Baltica'
+}
+.p_for_state{
+    font-size: 24px;
+    max-width: 247px;
+    max-height: 68px;
+    text-align: left;
+    font-family: 'Baltica';
+}
+.p_for_state22{
+    font-size: 22px;
+    max-width: 1100px;
+    height: 48px; 
+    text-align: left;
+    font-family: 'Baltica'
+}
+.p_for_state24{
+    font-size: 24px;
+    max-width: 1100px;
+    height: 48px; 
+    text-align: left;
+    font-family: 'Baltica'
+}
+.p_for_state28{
+    font-size: 28px;
+    max-width: 670px;
+    height: 35px; 
+    text-align: center;
+    font-family: 'Baltica'
+}
+.p_for_state32{
+    font-size: 32px;
+    max-width: 670px;
+    min-height: 35px;
+    text-align: center;
+    font-family: 'Baltica'
+}
+h1{
+    font-size: 32px;
+    font-family: 'Caslon_Becker';
+}
+h2{
+    font-size: 28px;
+    text-align: center;
+}
+h3{
+    font-size: 24px;
+    text-align: center;
+    font-family: 'Caslon_Becker';
+    
+}
+.h1_for64{
+    font-size: 64px;
+    font-weight: 700;
+    margin: 0 auto;
+    font-family: 'Caslon_Becker';
+}
+.h1_for48{
+    flex: 0 1 auto;
+    display: flex;
+    
+    justify-content: center;
+    align-items: center; 
+    text-align: center;
+     
+    border-radius: 64px;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding: 0px;
+    width: 100%;
+    max-width: 1130px;
+    min-height: 144px;
+    
+    height: 144px;
+    font-family: 'Caslon_Becker';
+}
+.h1_for128{
+    font-size: 128px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Caslon_Becker';
+}
+.for_footer_header{
+    font-size: 24px;
+    font-family: 'Caslon_Becker';
+}
+.width_text325{ max-width: 325px;}
+.mod_marginB200{margin-bottom: 200px;}
+.mod_marginB100{margin-bottom: 100px;}
+.mod_marginB50{margin-bottom: 50px;}
+.mod_marginB25{margin-bottom: 25px;}
+.mod_marginB24{margin-bottom: 24px;}
+.mod_marginB12{margin-bottom: 12px;}
+.mod_width900{width: 900px;}
+.mod_centerM{
+    margin: 0 auto;
+    text-align: center;
+}
+.mod_alginl{text-align: left;}
+
+
+
+
+.btn_fixed{
+    position: fixed;        /* ← привязана к окну */
+    bottom: 190px;           /* ← от низа */
+    right: 144px;            /* ← от правого края */
+    z-index: 10;          /* ← поверх контента */ 
+    max-width: 136px;
+    border-radius: 32px;
+}
+
+
+.btn_m{
+    color: #000000;
+    border-radius: 32px;
+    background: #F1B183;
+    max-width: 308px;
+    max-height: 44px;
+
+    transition: background 0.4s;
+    border: none;
+    cursor: pointer;
+}
+.btn_m:hover {background: #f8cfb4;}
+.btn_m:active {background: #5c4a3e;}
+
+
+.btn_fs{
+    display: flex;
+    flex: 1 1 auto;
+    color: #000000;
+    border-radius: 32px;
+    background: #F1B183;
+    width: 308px;
+    max-height: 44px;
+    justify-content: center;
+    padding-top: 4px;
+
+    transition: background 0.4s;
+    border: none;
+}
+.btn_fs:hover {background: #f8cfb4;}
+.btn_fs:active {background: #5c4a3e;}
+
+.btn_shop{
+    display: inline-block;      /* ← чтобы width/height работали */
+    text-decoration: none;      /* ← убрать подчёркивание */
+    text-align: center;         /* ← текст по центру */
+    line-height: 72px;          /* ← вертикальный центр (height: 45px) */   
+
+    color: #000000;
+    border-radius: 32px;
+    background: #ffffff;
+    max-width: 440px;
+    max-height: 72px;
+    width: 100%;
+    height: 72px;
+    transition: background 0.4s;
+    border: none;
+    cursor: pointer;            /* ← курсор-указатель */
+}
+.btn_shop:hover  { background: #999999; }
+.btn_shop:active { background: #494949; }  
+
+
+.btn_hf {
+    /* Для <a> — обязательно */
+    display: inline-block;      /* ← чтобы width/height работали */
+    text-decoration: none;      /* ← убрать подчёркивание */
+    text-align: center;         /* ← текст по центру */
+    line-height: 45px;          /* ← вертикальный центр (height: 45px) */
+    /* Ваши свойства */
+    color: #F5EBE1;
+    border-radius: 32px;
+    background: #3C3C3C;
+    max-width: 135px;
+    max-height: 45px;
+    width: 135px;
+    height: 45px;
+    transition: background 0.4s;
+    border: none;
+    cursor: pointer;
+
+}
+.btn_hf:hover  { background: #B7B7B7; }
+.btn_hf:active { background: #202020; }   
+
+.btn_circle{
+    border-radius: 50%; 
+    padding: 0;                   
+    width: 54px;
+    height: 54px;
+    justify-self: center;
+    display: inline-grid;
+    place-items: center;
+    border: none;
+}
+.btn-circle:hover  { background: #1b1b1b; }
+.btn-circle:active { transform: scale(0.95); }
+.btn_icon{
+    width: 136px;
+    height: 136px;
+    justify-self: center;
+    display: inline-grid;
+    place-items: center;
+    border-radius: 32px;
+}
+
+body{
+    background-color: #A79DDA;
+}
+
+div{
+    margin-bottom: 0;
+}
+
+
+header{
+    display: grid;
+    background: #3C3C3C;
+    color: #FAEBD6;
+    padding: 20px;
+    border-radius: 0 0 32px 32px;
+    max-width: 1360px;
+    margin: auto;
+}
+.nav_header{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);                   
+    box-sizing: border-box;
+    gap: 20px;
+    margin: auto;
+    align-items: center;
+}
+footer{
+    display: grid;
+    background: #3C3C3C;
+    color: #FAEBD6;
+    padding: 20px;
+    min-height: 90px;
+    margin: auto;
+    
+}
+.nav_footer{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);                   
+    box-sizing: border-box;
+    gap: 20px;
+    margin: auto;
+}
+
+
+
+             /* bootstrap JS*/
+             
+
+.main_flex{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.body_flex{
+    display: flex;
+    flex-direction: column;
+}
+.header_flex {
+    display: flex;
+    justify-content: center;       
+    align-items: center;
+  
+    background: #3C3C3C;
+    border-radius: 0 0 32px 32px;
+    max-width: 1360px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.nav_header_flex {
+    display: flex;
+    justify-content: center;  /* ← кнопки равномерно */
+    align-items: center;
+    gap: 48px;
+    width: 100%;
+}
+
+.nav_header_flex .btn {
+  flex: 1;                         /* ← кнопки равной ширины */
+}
+
+.footer_flex {
+    display: flex;
+    background: #3C3C3C;              
+   
+    padding: 20px 0;                    /* ← вертикальные отступы */
+    width: 100%;
+
+}
+.footer_flex_inner {
+    display: flex;
+    
+    margin: 0 auto;
+    padding: 0 20px;                /* ← горизонтальные отступы */
+    width: 100%                    
+}
+.nav_footer_flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+.nav_footer_flex .btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flex_container{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    max-width: 1360px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+.my_card {
+    max-height: 612px; 
+    background-color: #FAEBD6;
+    border-radius: 32px;
+    overflow: hidden;
+    display: flex;           /* Чтобы контент внутри располагался колонкой */
+    flex-direction: column;
+}
+
+.card_t{
+    flex: 0 0 325px;          
+    max-width: 600px;
+    height: 460px; 
+}
+.card_n{
+    flex: 0 0 440px;          
+      
+}
+
+.flex_img {  
+    flex: 0 1 100px;           
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;  
+    min-width: 100px; 
+}
+.img_full{
+    flex: 0 1 100px;
+    max-width: 1130px;
+}
+.img_nonfull{
+    flex: 0 1 100px;
+    max-width: 900px;
+}
+.img_littleT{
+    flex: 0 1 100px;
+    max-width: 325px;
+}
+.img_littleN{
+    flex: 0 1 100px;
+    max-width: 440px;  
+}
+
+
+.flex_animate_img{      
+    max-width: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+.flex_animate_img:hover{
+    transform: scale(1.05); 
+    box-shadow: 0 12px 8px rgba(0, 0, 0, 0.6);
+    border-radius: 32px;
+}
+
+
+.flex_card_text {
+    flex: 1;                      
+    min-width: 0;               
+    display: flex;
+    flex-direction: column;  
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.mod_background_flex{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+.zonef-1{
+    display: flex;  
+    flex-direction: column;  
+    flex: 1 0 auto; 
+    min-height: auto;
+    background: #A79DDA;
+    align-items: center; 
+    position: relative;
+    z-index: 2; 
+    
+}
+.zonef-2{
+    display: flex;  
+    flex-direction: column; 
+    align-items: center; 
+    flex: 1 0 auto;  
+    min-height: auto;
+    background: #514575;
+    padding: 0px 20px;
+    padding-top: 100px;
+}
+.zonef-s{
+    display: flex;  
+    flex-direction: column; 
+    align-items: center; 
+    flex: 1 0 auto;  
+    min-height: auto;
+    background: #A79DDA;
+    padding: 0px 20px;
+    padding-top: 100px;
+
+    width: 100%;
+    max-width: 1360px; /* Такая же ширина, как у header */
+    margin: 0 auto;    /* Центрирует сам блок на странице */
+}
+.zonef-sf{
+    display: flex;  
+    flex-direction: column; 
+    align-items: center; 
+    flex: 1 0 auto;  
+    min-height: 820px;
+    background: #A79DDA;
+
+}
+
+
+
+.order_card {
+    background-color: #ffffff;
+    border-radius: 32px;
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 25px 86px 25px 86px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.form_control {
+    background-color: #dcdcdc;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 16px;
+    width: 100%;            
+    box-sizing: border-box; 
+}
+.form_control:focus {
+    background-color: #dcdcdc;
+    box-shadow: none; /* Убираем стандартное синее свечение Bootstrap */
+    border: 1px solid #d4d4d4;
+}
+.divider {
+    border-top: 2px solid #000;
+    margin: 20px 0;
+}
+.delivery_box {
+    background-color: #dcdcdc;
+    border-radius: 16px;
+    width: 100%;   
+    padding: 20px;
+    box-sizing: border-box;
+}
+.form_label {
+    font-weight: 600;
+    margin-bottom: 0.3em;
+}
+.form_check_label {
+    margin-left: 0.3em;
+}
+
+
+/* Поля с ошибкой — красная рамка и фон */
+.is-invalid {
+    border: 2px solid #dc3545 !important;
+    background-color: #fff5f5 !important;
+}
+
+.is-invalid:focus {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+    background-color: #fff5f5 !important;
+}
+
+/* Блок доставки с ошибкой */
+.delivery_box.is-invalid {
+    border: 2px solid #dc3545 !important;
+    background-color: #fff5f5 !important;
+}
+
+/* Чекбокс/радио с ошибкой */
+.form-check-input.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+.form-check-input.is-invalid:focus {
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+}
+
+.stars {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.star {
+    position: absolute;
+    width: 64px;              
+    height: 64px;
+    opacity: 0.8;
+    transition: transform 0.3s ease, opacity 0.3s ease, filter 0.3s ease;
+    transform: translate(0, 0);
+    filter: drop-shadow(0 0 6px rgba(250, 235, 214, 0.6));
+    pointer-events: auto;
+}
+
+.star:hover {
+    opacity: 1;
+    filter: drop-shadow(0 0 14px rgba(255, 255, 255, 0.9));
+    transform: scale(1.4) translate(var(--dx, 0), var(--dy, 0));
+}
