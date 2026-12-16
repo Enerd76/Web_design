@@ -8,7 +8,7 @@
 
 # Важные ссылки связанные с проектом
 * ссылка гитхаб страница
-* figma
+* figma ( https://www.figma.com/design/hfyMBhTXuXZX8IG3PsoDfL/Untitled?node-id=0-1&t=GfIfamt0rE8qcZV9-1 )
 
 # Структура файлов
 1. **index.html** - Главная страница сайта, включает краткое содержание о каждом разделе сайта и реализован за счёт функций Flexbox.
